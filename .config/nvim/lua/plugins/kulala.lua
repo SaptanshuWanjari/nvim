@@ -11,6 +11,7 @@ return {
       global_keymaps = true,
       global_keymaps_prefix = "<leader>m",
       kulala_keymaps_prefix = "",
+      timeout = 180000,
     },
   },
 }
